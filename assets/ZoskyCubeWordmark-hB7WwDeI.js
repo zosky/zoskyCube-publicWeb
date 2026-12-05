@@ -1,0 +1,1 @@
+import{In as e,Nn as t,Zn as n,c as r,s as i,zn as a}from"./index-D45q9XMa.js";var o={},s={class:`wordmark`};function c(r,o){let c=i;return n(),e(`div`,s,[o[0]||=t(`div`,{class:`z`},`zosky`,-1),a(c,{currency:`zC`,class:`p`}),o[1]||=t(`div`,{class:`c`},`Cube`,-1)])}var l=r(o,[[`render`,c],[`__scopeId`,`data-v-729773e1`]]);export{l as t};

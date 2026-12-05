@@ -1,1 +1,0 @@
-import{An as e,Dn as t,Hn as n,o as r,s as i,wn as a}from"./index-DiGCh-Lg.js";var o={},s={class:`wordmark`};function c(i,o){let c=r;return n(),t(`div`,s,[o[0]||=a(`div`,{class:`z`},`zosky`,-1),e(c,{currency:`zC`,class:`p`}),o[1]||=a(`div`,{class:`c`},`Cube`,-1)])}var l=i(o,[[`render`,c],[`__scopeId`,`data-v-729773e1`]]);export{l as t};
